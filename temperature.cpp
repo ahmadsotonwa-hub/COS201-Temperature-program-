@@ -7,9 +7,9 @@ int main(){
     cout << "Enter temperature in Celcius: ";
     cin >> celcius;
 
-    farhenheit = ( celcius * 9.0/ 5.0) + 32;
+    fahrenheit = ( celcius * 9.0/ 5.0) + 32;
 
-    cout << "Temperature in Farhenheit is: " << farhenheit << endl;
+    cout << "Temperature in Fahrenheit is: " << fahrenheit << endl;
 
     return 0;
 }
